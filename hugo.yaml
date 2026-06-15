@@ -1,0 +1,104 @@
+baseURL: https://ethanlee.github.io/
+locale: zh-cn
+defaultContentLanguage: zh
+hasCJKLanguage: true
+title: Ethan's Blog
+theme:
+  - PaperMod
+
+enableRobotsTXT: true
+enableEmoji: true
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+taxonomies:
+  category: categories
+  tag: tags
+
+menus:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 20
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 30
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 40
+    - identifier: about
+      name: 关于
+      url: /about/
+      weight: 50
+
+params:
+  env: production
+  title: Ethan's Blog
+  description: 记录技术实践、工程经验和长期思考。
+  keywords:
+    - Blog
+    - Hugo
+    - PaperMod
+    - 技术笔记
+  author: Ethan
+  DateFormat: "2006-01-02"
+  defaultTheme: auto
+  disableThemeToggle: false
+  mainSections:
+    - posts
+
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  ShowToc: true
+  TocOpen: false
+  UseHugoToc: true
+
+  homeInfoParams:
+    Title: Ethan's Blog
+    Content: 技术笔记、工程实践和个人思考的长期记录。
+
+  socialIcons:
+    - name: github
+      url: https://github.com/ethanlee
+
+  social:
+    facebook_admin: ""
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 2
+
+markup:
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+    lineNos: false
+    style: monokai
