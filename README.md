@@ -16,4 +16,4 @@ hugo --gc --minify
 
 ## Deploy
 
-Push to the `main` branch of `ethanlee.github.io`. GitHub Actions builds the site and deploys `public/` to GitHub Pages.
+Push to the `main` branch of `ethanlee2000.github.io`. GitHub Actions builds the site and deploys `public/` to GitHub Pages.

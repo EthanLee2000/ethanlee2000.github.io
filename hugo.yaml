@@ -1,4 +1,4 @@
-baseURL: https://ethanlee.github.io/
+baseURL: https://ethanlee2000.github.io/
 locale: zh-cn
 defaultContentLanguage: zh
 hasCJKLanguage: true
@@ -82,7 +82,7 @@ params:
 
   socialIcons:
     - name: github
-      url: https://github.com/ethanlee
+      url: https://github.com/ethanlee2000
 
   social:
     facebook_admin: ""
